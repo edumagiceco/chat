@@ -1,0 +1,21 @@
+{
+  "name": "ai-tutor-chat",
+  "version": "1.0.0",
+  "description": "AI-powered chat interface for educational assistance",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000 --directory .",
+    "start": "python3 -m http.server 8000 --directory ."
+  },
+  "keywords": [
+    "ai",
+    "chat",
+    "tutor",
+    "education"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}

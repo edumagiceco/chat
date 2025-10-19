@@ -1,0 +1,58 @@
+.message {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+/* FR-005: Visual distinction between user and AI messages */
+.message-user {
+  background-color: #007bff;
+  color: white;
+  margin-left: auto;
+  text-align: right;
+}
+
+.message-ai {
+  background-color: #f1f3f5;
+  color: #212529;
+  margin-right: auto;
+  text-align: left;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.message-sender {
+  font-weight: 600;
+}
+
+.message-timestamp {
+  font-size: 0.75rem;
+}
+
+.message-content {
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.message-error {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background-color: #dc3545;
+  color: white;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+/* Ensure user messages align right */
+.message-user .message-header {
+  flex-direction: row-reverse;
+}
